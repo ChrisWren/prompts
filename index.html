@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prompt Generator</title>
+    <title>Song Idea Generator - Current Events Edition</title>
     <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -11,21 +11,31 @@
 </head>
 <body>
     <div class="container">
-        <h1>Prompt Generator</h1>
+        <h1>Song Idea Generator</h1>
+        <p class="subtitle">Create songs inspired by current events</p>
 
-        <div class="variables">
-            <h2>Variables</h2>
-            <div class="variable-input">
-                <label for="variable1">Variable 1:</label>
-                <input type="text" id="variable1" placeholder="e.g., a project name">
+        <div class="current-events-section">
+            <h2>Current Event Topic</h2>
+            <div class="event-controls">
+                <input type="text" id="eventTopic" placeholder="Enter a current event or trending topic...">
+                <button id="randomEventBtn" class="random-btn">Random Topic</button>
             </div>
-            <div class="variable-input">
-                <label for="variable2">Variable 2:</label>
-                <input type="text" id="variable2" placeholder="e.g., a city name">
+            <div class="genre-filter">
+                <label>Filter by Genre:</label>
+                <select id="genreFilter">
+                    <option value="all">All Genres</option>
+                    <option value="pop">Pop/Mainstream</option>
+                    <option value="rock">Rock/Alternative</option>
+                    <option value="hiphop">Hip-Hop/Rap</option>
+                    <option value="country">Country</option>
+                    <option value="electronic">Electronic/Dance</option>
+                    <option value="indie">Singer-Songwriter/Indie</option>
+                </select>
             </div>
+            <button id="generateBtn" class="generate-btn">Generate Song Ideas</button>
         </div>
 
-        <div id="prompts-container"></div>
+        <div id="ideas-container"></div>
     </div>
     <script src="script.js"></script>
 </body>
